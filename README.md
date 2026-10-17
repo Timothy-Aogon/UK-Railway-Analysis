@@ -2,8 +2,6 @@
 
 An end-to-end analysis of UK rail ticket sales, built with **Excel (Power Query)** for data cleaning and **Power BI** for an interactive revenue dashboard.
 
-![Dashboard](images/dashboard.png)
-
 ## Project Overview
 
 The dataset contains **31,653 rail ticket transactions** (purchases from 8 Dec 2023 to 30 Apr 2024, journeys from 1 Jan to 30 Apr 2024). The goal was to clean the raw data and answer a simple business question: **where does the revenue come from, and how is it trending?**
